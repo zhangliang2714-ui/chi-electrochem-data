@@ -1,0 +1,4 @@
+interface:
+  display_name: "辰华电化学工作站数据整理"
+  short_description: "校验辰华数据、换算RHE并生成科学图与统一可编辑HTML"
+  default_prompt: "使用 $chi-electrochem-data 整理辰华工作站数据，校验格式并生成可编辑科学图。"
